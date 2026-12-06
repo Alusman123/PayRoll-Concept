@@ -1,9 +1,20 @@
-public class EmployeeName {
+import java.util.*;
 
-  String [] names;
+public class EmployeeName extends App{
 
-  public static void Registername(){
+  ArrayList<String> names = new ArrayList<String>();
 
+  public void Addname(String name) {
+    
+    this.names.add(name);
+
+    
+  }
+
+  public void printNames() {
+   
+    String name = names.get(0);
+      System.out.println(name);
     
   }
 
